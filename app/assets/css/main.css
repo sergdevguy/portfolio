@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+:root {
+	--bg-dark: #050505;
+	--accent-blue: #00d2ff;
+	--accent-purple: #9d50bb;
+	--text-primary: #f0f0f0;
+	--text-secondary: #a0a0a0;
+}
+
+body {
+	@apply bg-[#050505] text-[#f0f0f0] font-sans selection:bg-[#00d2ff]/30 selection:text-white overflow-x-hidden;
+	font-family: 'Outfit', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+	font-family: 'Space Grotesk', sans-serif;
+}
+
+.glass-card {
+	@apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+}
+
+.glow-text {
+	text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+}
+
+.glow-border {
+	box-shadow: 0 0 20px rgba(0, 210, 255, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+	width: 6px;
+}
+
+::-webkit-scrollbar-track {
+	background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+	background: #1a1a1a;
+	border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: #2a2a2a;
+}
+
+/* GSAP animations helper classes */
+.reveal-text {
+	clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}

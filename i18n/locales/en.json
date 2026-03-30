@@ -1,0 +1,45 @@
+{
+	"hero": {
+		"badge": "Open for new challenges and achievements",
+		"title": "Frontend",
+		"title_accent": "Developer",
+		"subtitle": "Building modern web applications with Vue.js. {years} of experience, expertise in TypeScript, animations, and high‑load projects. Turning complex ideas into elegant code.",
+		"years": "6 years",
+		"cta_projects": "My work"
+	},
+	"skills": {
+		"title": "Technical",
+		"title_accent": "Arsenal",
+		"subtitle": "A comprehensive toolkit for building high‑performance and scalable web applications.",
+		"core_title": "Ecosystem Core",
+		"additional_title": "Additional Stack"
+	},
+	"experience": {
+		"title": "Experience",
+		"title_accent": "Timeline",
+		"subtitle": "A timeline of my professional journey and the impact I've made across different organizations."
+	},
+	"contact": {
+		"title": "Stay in",
+		"title_accent": "Touch",
+		"subtitle": "Ready to start a new mission? Drop a message and let's build something great together.",
+		"intro_title": "Awaiting",
+		"intro_title_accent": "Your Message",
+		"intro_subtitle": "I'm always looking for interesting projects and opportunities to push the boundaries of Frontend development. If you have a specific project or just want to connect, feel free to reach out — I'd be happy to hear from you.",
+		"form": {
+			"name_title": "Name",
+			"name_placeholder": "Your name",
+			"email_title": "Email",
+			"email_placeholder": "name\\@mail.ru",
+			"message_title": "Message",
+			"message_placeholder": "Tell me about your project...",
+			"send": "Send",
+			"sending": "Sending...",
+			"error_cant_send": "Failed to send the form",
+			"error_unknown": "Unknown error"
+		}
+	},
+	"footer": {
+		"text": "© Sergey Kharchenko. Portfolio"
+	}
+}
